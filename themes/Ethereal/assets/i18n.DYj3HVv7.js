@@ -1,0 +1,1 @@
+import{w as e}from"./client.CdZXYaCl.js";e(),typeof window<`u`&&((globalThis.__svelte??={}).v??=new Set).add(`5`);function t(e,t){let n=typeof window<`u`?window.i18nResources?.[e]:void 0;return n&&!n.includes(`#{`)?n:t}export{t};
